@@ -36,7 +36,7 @@ export interface SyncConfig {
    *   win32: "C:\\Users\\angan\\Code\\opencode-plugins"
    * }
    */
-  pluginBaseDir?: string | Record<NodeJS.Platform, string>;
+  pluginBaseDir?: string | Partial<Record<NodeJS.Platform, string>>;
 }
 
 export interface SyncState {
